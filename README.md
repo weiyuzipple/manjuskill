@@ -1,4 +1,4 @@
-# 船长AI视界
+# 
 
 一个从“灵感”走到“最终分镜”的中文 AI 影视创作工具。
 
@@ -10,7 +10,7 @@ GitHub 仓库名：`chuanzhangAIshijie`
 - 从 `self-hosted` 分支部署一份属于自己的可用网站。
 - 提供 1 个总流程入口技能和 4 个按固定顺序运行的生产技能。
 
-公开 Demo：[船长AI视界](https://captain-ai-studio.zhanganseng.chatgpt.site)
+公开 Demo：[](https://captain-ai-studio.zhanganseng.chatgpt.site)
 
 > 公开 Demo 的所有结果均为预制样例，只用于展示完整方法，不会调用 AI。Demo 严格区分“技能原生规则”和“案例管理信息”：双轨节奏属于分场大纲，不另造拉片步骤；真人感按原生模块顺序输出；静态图按七段结构先英文后中文；最终分镜逐镜写入完整表情。需要真正创作时，请安装技能，或部署自己的版本。
 
@@ -22,7 +22,7 @@ GitHub 仓库名：`chuanzhangAIshijie`
 
 ### 人物提示词不是只写长相
 
-生成涉及人物的图片提示词时，船长AI视界使用真人感技能锁定人物；进入最终分镜时，再由分镜情绪融合技能把人物表演写进每个镜头：
+生成涉及人物的图片提示词时，使用真人感技能锁定人物；进入最终分镜时，再由分镜情绪融合技能把人物表演写进每个镜头：
 
 1. **真人感增强｜`chuanzhangzhenren-prompts`**
    - 锁定成年人物的身份锚点、脸型、五官比例和辨识特征。
@@ -121,7 +121,7 @@ https://github.com/zhangxiansheng-888/chuanzhangAIshijie
 
 - 网站托管额度属于部署者自己的账号。
 - AI 调用费用属于填写 API Key 的使用者。
-- 不会占用船长AI视界公开 Demo 的 AI 额度。
+- 不会占用公开 Demo 的 AI 额度。
 - ChatGPT Plus 与 OpenAI API 仍是两套独立服务；API 需要单独开通计费。
 
 ## 本地运行公开 Demo
@@ -150,13 +150,13 @@ npm test
 - 不要把 `.env`、日志或包含密钥的截图提交到 GitHub。
 - 公开部署前，请自行检查服务器日志和托管平台设置。
 
-## 船长AI视界公众号
+## 公众号
 
-船长AI视界专注于 AI 影视创作方法与生产实践，持续分享故事创作、剧本结构、图像提示词、真人摄影质感、人物情绪表演、影视分镜和 AI 视频生成工作流。
+专注于 AI 影视创作方法与生产实践，持续分享故事创作、剧本结构、图像提示词、真人摄影质感、人物情绪表演、影视分镜和 AI 视频生成工作流。
 
 扫码关注公众号，获取技能更新、使用案例、提示词方法和创作流程说明。
 
-![船长AI视界公众号二维码](public/wechat-official-account-qr.jpg)
+![公众号二维码](public/wechat-official-account-qr.jpg)
 
 ## 目录结构
 
@@ -172,4 +172,4 @@ chuanzhangAIshijie/
 
 ## 开源许可
 
-本项目由船长AI视界发布，使用 [MIT License](LICENSE)。你可以学习、修改、分发和商用，但需保留“船长AI视界”的原许可与版权声明。
+本项目由发布，使用 [MIT License](LICENSE)。你可以学习、修改、分发和商用，但需保留“”的原许可与版权声明。
